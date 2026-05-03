@@ -2,6 +2,8 @@
 
 Welcome to the **AZ-700 Microsoft Azure Network Engineer Associate Ninja Training**! This repository is your comprehensive resource for preparing for the AZ-700 certification exam, Microsoft's specialized certification for Azure network engineers.
 
+**Maintained by [Cloud360 Training](https://cloud360.co)** - Your trusted partner for Azure certification preparation.
+
 Following the Microsoft Ninja Training format, this guide takes you from networking fundamentals to expert-level network design and implementation through a carefully structured learning path.
 
 ## 🎯 Training Philosophy
@@ -74,4 +76,10 @@ Before starting AZ-700, you should have:
 * Familiarity with hybrid connectivity scenarios
 
 ---
+## 📚 About Cloud360 Training
+
+**[Cloud360 Training](https://cloud360.co)** provides comprehensive, hands-on training for Microsoft Azure certifications. Our expert instructors and curated learning paths help professionals achieve their certification goals.
+
+**Explore more at [https://cloud360.co](https://cloud360.co)**
+
 *Disclaimer: This repository is an independent study guide and is not officially affiliated with Microsoft. Always refer to the [official Microsoft AZ-700 exam page](https://learn.microsoft.com/en-us/credentials/certifications/exams/az-700/) for the most up-to-date information.*
